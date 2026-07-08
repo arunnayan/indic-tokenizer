@@ -20,6 +20,9 @@ wheels/
 *.swo
 .claude/
 
+# Data
+data/
+
 # OS
 .DS_Store
 Thumbs.db
